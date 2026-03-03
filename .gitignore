@@ -1,0 +1,18 @@
+# UiPath
+
+# Folders
+.local/
+.localps/
+.settings/
+.tmh/
+.versions/
+.objects/
+.screenshots/
+.storage/
+
+# Files
+project.lock.json
+
+# Other
+*.screenshot
+*.xaml.bk
